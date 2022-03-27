@@ -13,7 +13,7 @@
 点击关于，点击关于窗口中版本号，按照提示操作即可自动更新
 
 ## 注意事项
-1. 如果请求的 Pixiv ID 或 Pixiv 网页链接 包含多张图片，请在 Pixiv ID 或 Pixiv 网页链接 后面添加 "-" 以及 所需图片的序号，例如: **97211676-6** 或者 **[https://www.pixiv.net/artworks/97211676-6](https://www.pixiv.net/artworks/97211676)**
+1. 如果请求的 Pixiv ID 或 Pixiv 网页链接 包含多张图片，请在 Pixiv ID 或 Pixiv 网页链接 后面添加 **-** 以及 **所需图片的序号**，例如: **97211676-6** 或者 **[https://www.pixiv.net/artworks/97211676-6](https://www.pixiv.net/artworks/97211676)**
 2. 以上功能目前仅支持 PNG , JPG 和 GIF 格式的图片
 3. 支持从 Pixiv 和其他本地可直接访问的地址 (直接输入图片直链即可) 获取图片
 4. Pixiv 的动图实际上不是 GIF，而是由多张静态图片拼接而成的，所以暂时只能获取到其中的一张静态图片)
