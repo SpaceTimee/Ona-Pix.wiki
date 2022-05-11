@@ -3,9 +3,8 @@
 2. 克隆本项目
 
 ## 1. 构建 Ona-Pix-Smms.exe (也可参考步骤2获取)
-1. 克隆本项目
-2. 使用 PyInstaller 将 Ona-Pix-Smms 项目下的 MainPy.py 打包为 Ona-Pix-Smms.exe
-3. 将 Ona-Pix-Smms.exe 放置在 Ona-Pix.exe 的生成目录下
+1. 使用 PyInstaller 将 Ona-Pix-Smms 项目下的 MainPy.py 打包为 Ona-Pix-Smms.exe
+2. 将 Ona-Pix-Smms.exe 放置在 Ona-Pix.exe 的生成目录下
 
 ## 2. 获取 Ona-Core.dll & Ona-Pix-Secret.dll & Sheas-Core.dll
 1. 下载克隆文件对应版本的 Ona Pix Setup.exe 并运行
