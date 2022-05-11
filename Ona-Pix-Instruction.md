@@ -1,3 +1,6 @@
+## 前期准备
+软件运行依赖 .Net5 运行环境 (Runtime 和 SDK)，如有需要可在[此处](https://dotnet.microsoft.com/zh-cn/download/dotnet/5.0)下载
+
 ## 主要功能 (举例)
 ### 直连查看图片
 在输入框中输入图片直链 (包括 pximg 直链)，或 Pixiv 网页链接，或 Pixiv ID，或本地图片路径 (以图搜图)，或任意关键词 (关键词搜图)，点击搜索即可直连查看原图
