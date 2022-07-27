@@ -2,7 +2,7 @@
 1. 安装较新版本的 [Windows](https://www.microsoft.com/zh-cn/software-download) & [Visual Studio](https://visualstudio.microsoft.com/zh-hans/downloads/) & [.Net5 开发环境](https://dotnet.microsoft.com/zh-cn/download/dotnet/5.0) 并适当配置
 2. 克隆本项目
 
-## 1. 构建 Ona-Pix-Smms.exe (也可参考步骤2获取)
+## 1. 构建 Ona-Pix-Smms.exe (1.1.5 及以后版本跳过此步骤)
 1. 使用 PyInstaller 将 Ona-Pix-Smms 项目下的 MainPy.py 打包为 Ona-Pix-Smms.exe
 2. 将 Ona-Pix-Smms.exe 放置在 Ona-Pix.exe 的生成目录下
 
