@@ -1,5 +1,5 @@
 ## 前期准备
-软件运行依赖 .Net5 运行环境 (Runtime 和 SDK)，如有需要可在[此处](https://dotnet.microsoft.com/zh-cn/download/dotnet/5.0)下载
+软件运行依赖 .Net8 运行环境 (Runtime 和 SDK)，如有需要可在[此处](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)下载
 
 ## 主要功能 (举例)
 ### 直连查看图片
